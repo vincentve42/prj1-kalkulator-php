@@ -15,6 +15,14 @@ function validateNum()
             }
             
         }
+        if(validate[i] == 'C')
+        {
+            document.getElementById("calc").value = " ";
+        }
+        if(validate[i] == '=')
+        {
+            document.getElementById("calc").value = " ";
+        }
     }
     
 }

@@ -1,5 +1,6 @@
 <?php 
 
+require __DIR__ . '/process/session.php';
 
 ?>
 
@@ -13,9 +14,10 @@
     <script src="javascript/script.js"></script>
 </head>
 <body>
-    <form action="">
+    <form action="process/click.php" method="post">
     <h4>Kalkulator</h4>
-    <input type="text" id="calc">
+   
+    <input type="text" name='nilai' id="calc" <?php echo 'value='. $_SESSION['nilai'] ?>>
     <div>
         <input type='button' value="1" onclick="addToNum('1')">
         <input type='button' value="2" onclick="addToNum('2')">
@@ -37,8 +39,8 @@
     <div>
         <input type='button' value="0" onclick="addToNum('0')">
         <input type='button' value="/" onclick="addToNum('/')">
-        <input type='button' value="C" onclick="addToNum('C')">
-        <input type='button' value="=" onclick="addToNum('=')">
+        <button name="clear">C</button>
+        <button name="=">=</button>
     </div>
    </form>
 </body>
